@@ -1,0 +1,35 @@
+.li-task-item button{
+    margin-left: 5px;
+    padding: 5px 10px 5px 10px;
+    cursor: pointer;
+}
+
+.li-task-item button.delete{
+    background-color: red;
+    border-radius: 10px;
+    border: red;
+    color: white;
+}
+
+.li-task-item button.edit{
+    background-color: blue;
+    border-radius: 10px;
+    border: blue;
+    color: white;
+}
+
+.li-task-item button.save{
+    background-color: green;
+    border-radius: 10px;
+    border: green;
+    color: white;
+}
+
+
+.li-task-item input.task-name{
+   max-width: 100px;
+}
+
+.li-task-item{
+    display: inline list-item;
+}
