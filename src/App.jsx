@@ -49,9 +49,14 @@ function App() {
           <UserProfile id="2" />
       </section>
       <section id="spacer"></section>
-
+      
       <section className='container'>
           <SyncedInputs />
+      </section>
+      <section id="spacer"></section>
+
+        <section className='container'>
+          <FilterableList />
       </section>
       <section id="spacer"></section>
     </>
