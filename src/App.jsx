@@ -1,13 +1,13 @@
 import Section from './features/usecontext-e1/components/Section'
 import Heading from './features/usecontext-e1/components/Heading'
+import { Component1 } from './features/usecontext-e2/components/Component1'
 import './App.css'
 
 function App() {
- 
 
   return (
     <>
-      <section>
+      <section className='container'>
         <Section >
           <Heading>Title</Heading>
           <Section>
@@ -29,13 +29,13 @@ function App() {
         </Section>
       </section>
 
-      <div className="ticks"></div>
+      <section id="spacer"></section>
 
-      <section>
-      
+      <section className='container'>
+          <Component1 />
       </section>
 
-      <div className="ticks"></div>
+      
       <section id="spacer"></section>
     </>
   )
