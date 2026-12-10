@@ -3,6 +3,7 @@ import Heading from './features/usecontext-e1/components/Heading'
 import { Component1 } from './features/usecontext-e2/components/Component1'
 import Tasks from './features/usereducer-s1/components/Tasks.jsx';
 import TasksReducer from './features/usereducer-s1/components/TasksReducer.jsx';
+import { UserProfile } from './features/usecontext-s1/components/UserProfile.tsx';
 import './App.css'
 
 function App() {
@@ -41,6 +42,11 @@ function App() {
          <h1 style={styles.title}>Hello, Reducer!</h1>      
          <TasksReducer />
         <Tasks />      
+      </section>
+      <section id="spacer"></section>
+
+         <section className='container'>
+          <UserProfile id="2" />
       </section>
       <section id="spacer"></section>
     </>
