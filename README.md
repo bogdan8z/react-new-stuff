@@ -1,1 +1,8 @@
 # React basics
+
+[sharing state ex 1](/src/features/sharing-state-ex-1/README.md)
+[sharing state ex 2](/src/features/sharing-state-ex-2/README.md)
+[usecontext ex 1](/src/features/usecontext-e1/README.md)
+[usecontext ex 2](/src/features/usecontext-e2/README.md)
+[Read user profiles from api and display a user](/src/features/usecontext-s1/README.md)
+[usereducer sample](/src/features/usereducer-s1/README.md)
