@@ -1,12 +1,22 @@
 import Section from './features/usecontext-e1/components/Section'
 import Heading from './features/usecontext-e1/components/Heading'
 import { Component1 } from './features/usecontext-e2/components/Component1'
-import Tasks from './features/usereducer-s1/components/Tasks.jsx';
-import TasksReducer from './features/usereducer-s1/components/TasksReducer.jsx';
-import { UserProfile } from './features/usecontext-s1/components/UserProfile.tsx';
+import Tasks from './features/usereducer-s1/components/Tasks.jsx'
+import TasksReducer from './features/usereducer-s1/components/TasksReducer.jsx'
+import { UserProfile } from './features/usecontext-s1/components/UserProfile.tsx'
+import SyncedInputs from './features/sharing-state-ex-1/components/SyncedInputs.jsx'
+import FilterableList from './features/sharing-state-ex-2/components/FilterableList.jsx'
 import './App.css'
 
 function App() {
+  const styles = {
+    main: {
+      padding: '20px',
+    },
+    title: {
+      color: '#5C6AC4'
+    },
+  }
 
   return (
     <>

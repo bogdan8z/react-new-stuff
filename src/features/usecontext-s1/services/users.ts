@@ -16,11 +16,10 @@ const users: User[] = [
 ];
 
 export function getUser(id: number | string): Promise<User> {
-   
+
   return new Promise((resolve, reject) => {
     setTimeout(() => {
       const user = users.find((u) => u.id === Number(id));
-console.log(user);
       if (user) resolve(user);
       else reject(new Error("User not found"));
     }, 1000); // Simulate API delay
