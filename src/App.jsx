@@ -1,6 +1,8 @@
 import Section from './features/usecontext-e1/components/Section'
 import Heading from './features/usecontext-e1/components/Heading'
 import { Component1 } from './features/usecontext-e2/components/Component1'
+import Tasks from './features/usereducer-s1/components/Tasks.jsx';
+import TasksReducer from './features/usereducer-s1/components/TasksReducer.jsx';
 import './App.css'
 
 function App() {
@@ -27,15 +29,19 @@ function App() {
               </Section>
           </Section>
         </Section>
-      </section>
-
+      </section>      
       <section id="spacer"></section>
 
       <section className='container'>
           <Component1 />
-      </section>
+      </section>      
+      <section id="spacer"></section>
 
-      
+      <section className='container'>
+         <h1 style={styles.title}>Hello, Reducer!</h1>      
+         <TasksReducer />
+        <Tasks />      
+      </section>
       <section id="spacer"></section>
     </>
   )
